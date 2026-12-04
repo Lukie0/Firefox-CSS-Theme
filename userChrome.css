@@ -9,6 +9,17 @@
   --toolbar-bottom-separator-color: transparent;
   --toolbarbutton-border-radius: 8px !important;
   --urlbar-border-radius: 8px !important;
+  --border-radius-circle: 8px !important;
+  --urlbar-inner-border-radius: 6px !important;
+  --button-border-radius: 8px !important;
+  --arrowpanel-border-radius: 8px !important;
+  --panel-border-radius: 8px !important;
+  --border-radius-small: 8px !important;
+  --border-radius-medium: 8px !important;
+  --border-radius-large: 8px !important;
+  --menuitem-border-radius: 8px !important;
+  --panel-menuitem-border-radius: 8px !important;
+  --arrowpanel-menuitem-border-radius: 8px !important;
 }
 
 
@@ -21,6 +32,20 @@
   color: var(--accent-color) !important;
   font-family: "JetBrains Mono", "Ubuntu Mono", monospace !important;
   border-bottom: none !important;
+}
+
+
+.subviewbutton,
+menuitem,
+menu {
+  border-radius: 8px !important;
+}
+
+
+toolbarbutton.bookmark-item {
+  border-radius: 6px !important;
+  --toolbarbutton-border-radius: 6px !important;
+  padding: 1px 6px !important;
 }
 
 
@@ -99,8 +124,20 @@
 }
 
 
-#urlbar-searchmode-switcher {
-  border-radius: 4px !important;
+#urlbar-searchmode-switcher,
+.searchmode-switcher {
+  border-radius: 6px !important;
+  --button-border-radius: 6px !important;
+}
+
+
+#urlbar-searchmode-switcher-popup menuitem,
+#urlbar-searchmode-switcher-popup .subviewbutton,
+.searchmode-switcher-popup menuitem,
+.searchmode-switcher-popup .subviewbutton,
+menupopup menuitem,
+menupopup menu {
+  border-radius: 6px !important;
 }
 
 
@@ -134,4 +171,3 @@
   box-shadow: none !important;
   border-radius: 4px !important;
 }
-
