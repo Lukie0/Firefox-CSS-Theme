@@ -54,8 +54,6 @@ toolbarbutton.bookmark-item {
   background-color: #2d2d2d !important;
   background-image: none !important;
   border: 2px solid #49734b !important;
-  outline: 1px solid #49734b !important;
-  outline-offset: none !important;
   box-shadow: none !important;
   border-radius: 8px !important;
 }
@@ -84,10 +82,6 @@ toolbarbutton.bookmark-item {
 .tab-close-button {
     padding: 2px !important;
     margin: 2px !important;
-}
-
-
-.tab-close-button {
     width: 16px !important;
     height: 16px !important;
 }
