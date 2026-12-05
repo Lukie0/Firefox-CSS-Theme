@@ -20,6 +20,7 @@
   --menuitem-border-radius: 8px !important;
   --panel-menuitem-border-radius: 8px !important;
   --arrowpanel-menuitem-border-radius: 8px !important;
+  --tab-loading-fill: #70b974 !important;
 }
 
 
@@ -99,7 +100,14 @@ toolbarbutton.bookmark-item {
 
 
 .tab-loading-burst::before {
-  filter: hue-rotate(5deg) saturate(1.0) !important;
+  filter: none !important;
+}
+
+
+.tabbrowser-tab[bursting] .tab-loading-burst::before,
+.tab-loading-burst[bursting]::before {
+  background-image: none !important;
+  background-color: #70b974 !important;
 }
 
 
