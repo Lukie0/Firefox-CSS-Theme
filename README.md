@@ -3,3 +3,13 @@ A simple Green-Grey CSS theme for Firefox that aims to replicate Mozilla's Proto
 ![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/dda01785d839c67501448c2f55115db2f8627cea/TabsImage.png)
 
 ![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/26001ec70eb1bd1ad7eb28a783541fd65eed2180/demo.gif)
+
+<details>
+<summary><h2>Theme Installation:</h2></summary>
+1. Type 'about:config' into the URL bar, accept the warning popup if it appears.
+2. Search for 'toolkit.legacyUserProfileCustomizations.stylesheets', and make sure it is set to 'true'.
+3. Type 'about:support' into the URL bar, find the profile directory and open it in your file manager.
+4. Create a new folder, and name it 'chrome'. In the 'chrome' folder, paste the 'userChrome.css' file.
+5. Restart Firefox.
+
+</details>
