@@ -1,8 +1,5 @@
-A simple Green-Grey CSS theme for Firefox.
+A simple Green-Grey CSS theme for Firefox that aims to replicate Mozilla's Proton UI.
 
-**Image of theme:**
+![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/dda01785d839c67501448c2f55115db2f8627cea/TabsImage.png)
 
-![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/6eec24464b782048d3d3dad88c173b52d5b755ac/ImageOfTheme.png)
-
-
-**Currently working on Nova support.**
+![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/dda01785d839c67501448c2f55115db2f8627cea/FullscreenImage.png)
