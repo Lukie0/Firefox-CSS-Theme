@@ -13,3 +13,4 @@ A simple Green-Grey CSS theme for Firefox that aims to replicate Mozilla's Proto
 5. Restart Firefox.
 
 </details>
+
