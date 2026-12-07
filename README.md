@@ -1,4 +1,4 @@
-A simple Green-Grey CSS theme for Firefox that aims to replicate Mozilla's Proton UI.
+<p style="font-size: 20px;">A simple Green-Grey CSS theme for Firefox that aims to replicate Mozilla's Proton UI.</p>
 
 ![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/dda01785d839c67501448c2f55115db2f8627cea/TabsImage.png)
 
