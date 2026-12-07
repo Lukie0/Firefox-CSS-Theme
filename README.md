@@ -3,7 +3,7 @@
 
 ![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/dda01785d839c67501448c2f55115db2f8627cea/TabsImage.png)
 
-<h6> Live demonstration. </h6>
+<h6> Live demonstration on Linux Mint 22.3 </h6>
 
 ![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/26001ec70eb1bd1ad7eb28a783541fd65eed2180/demo.gif)
 
