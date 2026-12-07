@@ -2,7 +2,7 @@
 
 ![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/dda01785d839c67501448c2f55115db2f8627cea/TabsImage.png)
 
-Selected tab has a green outline, unselected tabs have a grey outline.
+<h6>Selected tab has a green outline, unselected tabs have a grey outline. </h6>
 
 
 ![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/26001ec70eb1bd1ad7eb28a783541fd65eed2180/demo.gif)
