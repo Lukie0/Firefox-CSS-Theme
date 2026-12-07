@@ -1,12 +1,10 @@
 <h1> A simple Green-Grey CSS theme for Firefox that aims to replicate Mozilla's Proton UI. </h1>
-
-![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/dda01785d839c67501448c2f55115db2f8627cea/TabsImage.png)
 <h6> Selected tab has a green outline, unselected tabs have a grey outline. </h6>
+![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/dda01785d839c67501448c2f55115db2f8627cea/TabsImage.png)
 
-
-
-![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/26001ec70eb1bd1ad7eb28a783541fd65eed2180/demo.gif)
 <h6> Live demonstration. </h6>
+![image alt](https://github.com/Lukie0/FirefoxCSSTheme/blob/26001ec70eb1bd1ad7eb28a783541fd65eed2180/demo.gif)
+
 <details open>
 <summary><h2>Theme Installation:</h2></summary>
   
